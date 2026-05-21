@@ -1,1 +1,5 @@
-files/
+reference files/
+*.pdf
+*.PDF
+*.jpg
+*.png
