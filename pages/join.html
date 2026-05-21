@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>조합 가입 | 포텐협동조합</title>
+  <meta name="description" content="포텐협동조합 조합원 가입 신청 - 경영지도사, 기술지도사 등 전문가 환영">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="../index.html" class="nav-logo">
+      <svg class="nav-logo-icon" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18,62 Q8,44 16,28 Q24,12 36,20 Q44,26 40,40 Q36,26 44,20 Q56,12 64,28 Q72,44 62,62 Q57,70 50,64 L40,50 L30,64 Q23,70 18,62Z" fill="#1a6db5"/>
+        <circle cx="40" cy="16" r="8" fill="#e8952a"/>
+        <path d="M34,16 Q40,8 46,16" stroke="#e8952a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div class="nav-logo-text">
+        <span class="name">포텐협동조합</span>
+        <span class="slogan">함께, 더 멀리</span>
+      </div>
+    </a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="../index.html" class="nav-link">홈</a></li>
+      <li class="nav-item">
+        <span class="nav-link">소개 <span class="arrow">▾</span></span>
+        <div class="dropdown">
+          <a href="about.html">조합 소개</a>
+          <a href="business.html">사업 소개</a>
+          <a href="charter.html">정관</a>
+          <a href="members.html">조합원 명부</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="news.html" class="nav-link">소식 · 공지</a></li>
+      <li class="nav-item"><a href="join.html" class="nav-join">조합 가입</a></li>
+    </ul>
+    <button class="hamburger" aria-label="메뉴"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu">
+  <a href="../index.html">홈</a>
+  <a href="#">소개</a>
+  <div class="mobile-sub">
+    <a href="about.html">조합 소개</a>
+    <a href="business.html">사업 소개</a>
+    <a href="charter.html">정관</a>
+    <a href="members.html">조합원 명부</a>
+  </div>
+  <a href="news.html">소식 · 공지</a>
+  <a href="join.html" class="mobile-join-btn">조합 가입 신청</a>
+</div>
+
+<div class="page-wrap">
+  <section class="page-hero">
+    <h1>조합 가입 신청</h1>
+    <p>포텐협동조합과 함께 전문가 네트워크를 만들어가세요</p>
+    <div class="breadcrumb">
+      <a href="../index.html">홈</a>
+      <span class="sep">›</span>
+      <span>조합 가입</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="join-layout">
+
+        <!-- 가입 신청 폼 -->
+        <div class="form-section">
+          <h2>가입 신청서</h2>
+          <p>아래 내용을 작성하시면 담당자가 확인 후 2주 이내에 연락드립니다.</p>
+
+          <form id="joinForm">
+
+            <!-- 기본 정보 -->
+            <div class="form-row">
+              <div class="form-group">
+                <label>성명 <span class="req">*</span></label>
+                <input type="text" class="form-control" name="name" placeholder="성명을 입력하세요" required>
+                <span class="field-error" style="display:none; color:#e74c3c; font-size:12px; margin-top:4px;">필수 입력 항목입니다.</span>
+              </div>
+              <div class="form-group">
+                <label>휴대전화 <span class="req">*</span></label>
+                <input type="tel" class="form-control" name="phone" placeholder="010-0000-0000" required>
+                <span class="field-error" style="display:none; color:#e74c3c; font-size:12px; margin-top:4px;">필수 입력 항목입니다.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>이메일 <span class="req">*</span></label>
+                <input type="email" class="form-control" name="email" placeholder="이메일 주소" required>
+                <span class="field-error" style="display:none; color:#e74c3c; font-size:12px; margin-top:4px;">필수 입력 항목입니다.</span>
+              </div>
+              <div class="form-group">
+                <label>직장 및 직위</label>
+                <input type="text" class="form-control" name="job" placeholder="예: ○○컨설팅 / 대표">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>주소 (우편물 수령지) <span class="req">*</span></label>
+              <input type="text" class="form-control" name="address" placeholder="우편물을 받으실 주소를 입력하세요" required>
+              <span class="field-error" style="display:none; color:#e74c3c; font-size:12px; margin-top:4px;">필수 입력 항목입니다.</span>
+            </div>
+
+            <div class="form-group">
+              <label>전문 분야 <span class="req">*</span></label>
+              <select class="form-control" name="specialty" required>
+                <option value="">선택하세요</option>
+                <option value="경영지도사">경영지도사</option>
+                <option value="기술지도사">기술지도사</option>
+                <option value="경영컨설턴트">경영컨설턴트</option>
+                <option value="기술컨설턴트">기술컨설턴트</option>
+                <option value="사업화전문가">사업화 전문가</option>
+                <option value="마케팅전문가">마케팅 전문가</option>
+                <option value="기타">기타 전문 경력</option>
+              </select>
+              <span class="field-error" style="display:none; color:#e74c3c; font-size:12px; margin-top:4px;">필수 선택 항목입니다.</span>
+            </div>
+
+            <div class="form-group">
+              <label>가입 동기 및 자기소개</label>
+              <textarea class="form-control" name="intro" rows="4" placeholder="가입 동기, 전문 경력, 조합에서 기여하고 싶은 점 등을 자유롭게 작성해 주세요." style="resize: vertical;"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>조합비 약정</label>
+              <div style="background: var(--light-bg); border: 2px solid var(--border); border-radius: var(--radius); padding: 16px 20px; font-size: 15px; color: var(--primary); font-weight: 700;">
+                1구좌 · 500,000원 (1인 1구좌 기본)
+              </div>
+              <p style="font-size: 12px; color: var(--text-muted); margin-top: 6px;">출자금은 가입 승인 후 1개월 이내에 납부합니다.</p>
+            </div>
+
+            <hr class="form-divider">
+
+            <!-- 개인정보 동의 -->
+            <h3 style="font-size: 16px; color: var(--primary); margin-bottom: 16px;">개인정보 수집·이용 동의</h3>
+
+            <div class="form-group">
+              <div class="consent-box">
+                <strong>1. 개인정보의 수집·이용에 관한 사항</strong><br>
+                포텐협동조합 조합원 가입신청과 관련하여 귀하의 개인정보를 수집·이용하기 위하여 「개인정보보호법」 제15조의 규정에 따라 동의를 구합니다.<br><br>
+                • 수집 항목: 성명, 주소, 휴대전화번호, 이메일<br>
+                • 이용 목적: 조합원 가입 심사, 조합 운영 연락, 총회 소집 통지<br>
+                • 보유 기간: 동의일로부터 3년 (탈퇴 시 즉시 파기)<br><br>
+                <strong>2. 개인정보의 제공에 관한 사항</strong><br>
+                제공받는 자: 중앙부처, 지방자치단체 및 관련 기관·단체<br>
+                제공 목적: 협동조합 인가 및 관리, 조합원 현황 신고, 관련 지원사업 신청·관리 등<br>
+                제공 항목: 성명, 소속<br><br>
+                귀하는 개인정보 수집·이용에 대한 동의를 거부할 권리가 있으며, 동의를 거부하시는 경우 조합원 가입 및 관련 서비스 제공이 제한될 수 있습니다.
+              </div>
+              <label class="checkbox-group" style="margin-top: 12px;">
+                <input type="checkbox" name="consent1" required>
+                <span>개인정보 수집·이용에 동의합니다. <span class="req">*</span></span>
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label class="checkbox-group">
+                <input type="checkbox" name="consent2" required>
+                <span>개인정보 제3자 제공에 동의합니다. <span class="req">*</span></span>
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label class="checkbox-group">
+                <input type="checkbox" name="consent3" required>
+                <span>포텐협동조합 설립취지와 목적에 동의하고, 정관을 성실히 준수하며 조합운영에 적극적으로 참여할 것을 서약합니다. <span class="req">*</span></span>
+              </label>
+            </div>
+
+            <button type="submit" class="submit-btn">가입 신청서 제출하기</button>
+
+            <p style="font-size: 12px; color: var(--text-muted); text-align: center; margin-top: 16px; line-height: 1.6;">
+              본 온라인 신청서는 접수 목적으로 활용됩니다.<br>
+              정식 서명이 필요한 서류는 담당자가 별도 안내합니다.
+            </p>
+
+          </form>
+        </div>
+
+        <!-- 사이드바 -->
+        <div class="join-sidebar">
+
+          <div class="sidebar-card">
+            <h3>가입 자격</h3>
+            <div class="check-list">
+              <div class="check-item">
+                <div class="check-icon">✓</div>
+                <span>경영지도사 자격 보유자</span>
+              </div>
+              <div class="check-item">
+                <div class="check-icon">✓</div>
+                <span>기술지도사 자격 보유자</span>
+              </div>
+              <div class="check-item">
+                <div class="check-icon">✓</div>
+                <span>이에 준하는 전문 경력 보유자</span>
+              </div>
+              <div class="check-item">
+                <div class="check-icon">✓</div>
+                <span>설립목적에 동의하고 의무 이행 의지가 있는 자</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>가입 절차</h3>
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+              <div style="display: flex; gap: 12px; align-items: flex-start;">
+                <div style="width: 28px; height: 28px; background: var(--primary); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0;">1</div>
+                <div>
+                  <div style="font-weight: 700; font-size: 14px; color: var(--primary);">온라인 신청</div>
+                  <div style="font-size: 13px; color: var(--text-muted);">좌측 양식 작성 및 제출</div>
+                </div>
+              </div>
+              <div style="display: flex; gap: 12px; align-items: flex-start;">
+                <div style="width: 28px; height: 28px; background: var(--accent); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0;">2</div>
+                <div>
+                  <div style="font-weight: 700; font-size: 14px; color: var(--primary);">자격 확인</div>
+                  <div style="font-size: 13px; color: var(--text-muted);">신청 후 2주 이내 결과 통보</div>
+                </div>
+              </div>
+              <div style="display: flex; gap: 12px; align-items: flex-start;">
+                <div style="width: 28px; height: 28px; background: var(--secondary); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0;">3</div>
+                <div>
+                  <div style="font-weight: 700; font-size: 14px; color: var(--primary);">서류 제출</div>
+                  <div style="font-size: 13px; color: var(--text-muted);">가입신청서 (서명), 개인정보동의서</div>
+                </div>
+              </div>
+              <div style="display: flex; gap: 12px; align-items: flex-start;">
+                <div style="width: 28px; height: 28px; background: #27ae60; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0;">4</div>
+                <div>
+                  <div style="font-weight: 700; font-size: 14px; color: var(--primary);">출자금 납부</div>
+                  <div style="font-size: 13px; color: var(--text-muted);">가입 승인 후 1개월 이내 납부<br>1구좌 = 500,000원</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>조합 기본 정보</h3>
+            <table class="info-table">
+              <tr>
+                <td class="label-col">이사장</td>
+                <td class="val-col">박동구</td>
+              </tr>
+              <tr>
+                <td class="label-col">사무실</td>
+                <td class="val-col">042-716-5696</td>
+              </tr>
+              <tr>
+                <td class="label-col">주소</td>
+                <td class="val-col" style="font-size: 13px;">대전 동구 태전로 24, 3층</td>
+              </tr>
+              <tr>
+                <td class="label-col">1구좌</td>
+                <td class="val-col">500,000원</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="alert alert-warning">
+            <span>📌</span>
+            <div style="font-size: 13px; line-height: 1.6;">
+              온라인 신청 후 담당자가 연락드립니다. 문의사항은 <strong>042-716-5696</strong>으로 연락주세요.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-text">포텐협동조합</div>
+        <div class="logo-en">Poten Co-op · Together, Further</div>
+        <p>경영·기술·사업화 전문가들이<br>자주적·자립적·자치적으로 협력하는<br>전문가 협동조합</p>
+      </div>
+      <div class="footer-col">
+        <h4>바로가기</h4>
+        <ul>
+          <li><a href="about.html">조합 소개</a></li>
+          <li><a href="business.html">사업 소개</a></li>
+          <li><a href="charter.html">정관</a></li>
+          <li><a href="members.html">조합원 명부</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>소식</h4>
+        <ul>
+          <li><a href="news.html">공지사항</a></li>
+          <li><a href="join.html">조합 가입</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>연락처</h4>
+        <p>📍 대전광역시 동구 태전로 24, 3층</p>
+        <p>📞 042-716-5696</p>
+        <p>📋 사업자등록번호: 661-87-04078</p>
+        <p>🏛️ 이사장: 박동구</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 포텐협동조합. All rights reserved.</span>
+      <span>설립일: 2026년 3월 27일</span>
+    </div>
+  </footer>
+</div>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

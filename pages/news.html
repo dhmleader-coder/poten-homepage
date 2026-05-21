@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>소식 · 공지 | 포텐협동조합</title>
+  <meta name="description" content="포텐협동조합의 최신 소식과 공지사항을 확인하세요.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="../index.html" class="nav-logo">
+      <svg class="nav-logo-icon" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18,62 Q8,44 16,28 Q24,12 36,20 Q44,26 40,40 Q36,26 44,20 Q56,12 64,28 Q72,44 62,62 Q57,70 50,64 L40,50 L30,64 Q23,70 18,62Z" fill="#1a6db5"/>
+        <circle cx="40" cy="16" r="8" fill="#e8952a"/>
+        <path d="M34,16 Q40,8 46,16" stroke="#e8952a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div class="nav-logo-text">
+        <span class="name">포텐협동조합</span>
+        <span class="slogan">함께, 더 멀리</span>
+      </div>
+    </a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="../index.html" class="nav-link">홈</a></li>
+      <li class="nav-item">
+        <span class="nav-link">소개 <span class="arrow">▾</span></span>
+        <div class="dropdown">
+          <a href="about.html">조합 소개</a>
+          <a href="business.html">사업 소개</a>
+          <a href="charter.html">정관</a>
+          <a href="members.html">조합원 명부</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="news.html" class="nav-link active">소식 · 공지</a></li>
+      <li class="nav-item"><a href="join.html" class="nav-join">조합 가입</a></li>
+    </ul>
+    <button class="hamburger" aria-label="메뉴"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu">
+  <a href="../index.html">홈</a>
+  <a href="#">소개</a>
+  <div class="mobile-sub">
+    <a href="about.html">조합 소개</a>
+    <a href="business.html">사업 소개</a>
+    <a href="charter.html">정관</a>
+    <a href="members.html">조합원 명부</a>
+  </div>
+  <a href="news.html">소식 · 공지</a>
+  <a href="join.html" class="mobile-join-btn">조합 가입 신청</a>
+</div>
+
+<div class="page-wrap">
+  <section class="page-hero">
+    <h1>소식 · 공지</h1>
+    <p>포텐협동조합의 최신 소식과 공지사항</p>
+    <div class="breadcrumb">
+      <a href="../index.html">홈</a>
+      <span class="sep">›</span>
+      <span>소식 · 공지</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- 필터 탭 -->
+      <div style="display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap;">
+        <button onclick="filterNews('all', this)" class="btn btn-dark btn-sm" style="border-radius: 50px;">전체</button>
+        <button onclick="filterNews('notice', this)" class="btn btn-sm" style="border-radius: 50px; background: var(--light-bg); color: var(--text); border: 1px solid var(--border);">공지사항</button>
+        <button onclick="filterNews('event', this)" class="btn btn-sm" style="border-radius: 50px; background: var(--light-bg); color: var(--text); border: 1px solid var(--border);">이벤트</button>
+        <button onclick="filterNews('report', this)" class="btn btn-sm" style="border-radius: 50px; background: var(--light-bg); color: var(--text); border: 1px solid var(--border);">활동보고</button>
+      </div>
+
+      <div class="news-list" id="newsList">
+
+        <!-- 공지 1 -->
+        <div class="news-card" data-category="notice">
+          <div class="news-date">
+            <div class="day">03</div>
+            <div class="month">MAY 2026</div>
+          </div>
+          <div style="flex: 1;">
+            <span class="news-badge notice">공지</span>
+            <div class="news-title">제1회 정기총회 결과 보고</div>
+            <div class="news-preview">2026년 5월 3일(일) 포텐협동조합 제1회 정기총회가 성황리에 개최되었습니다. 이번 총회에서는 2026년 사업계획 및 예산 승인, 임원 선출, 운영 방향 결정 등 주요 안건이 처리되었습니다. 조합원 여러분의 적극적인 참여에 감사드립니다.</div>
+          </div>
+        </div>
+
+        <!-- 공지 2 -->
+        <div class="news-card" data-category="notice">
+          <div class="news-date">
+            <div class="day">30</div>
+            <div class="month">APR 2026</div>
+          </div>
+          <div style="flex: 1;">
+            <span class="news-badge notice">공지</span>
+            <div class="news-title">초기 조합원 42명 가입 완료 안내</div>
+            <div class="news-preview">2026년 4월 30일까지 경영지도사, 기술지도사 등 전문가 42명이 포텐협동조합에 공식 가입을 완료하였습니다. 출자금 납입을 마치신 모든 조합원분들께 감사드리며, 함께 성장하는 협동조합을 만들어가겠습니다.</div>
+          </div>
+        </div>
+
+        <!-- 이벤트 1 -->
+        <div class="news-card" data-category="event">
+          <div class="news-date">
+            <div class="day">27</div>
+            <div class="month">MAR 2026</div>
+          </div>
+          <div style="flex: 1;">
+            <span class="news-badge event">이벤트</span>
+            <div class="news-title">포텐협동조합 공식 설립 완료 — 사업자등록 발급</div>
+            <div class="news-preview">2026년 3월 27일 대전세무서로부터 사업자등록증을 발급받아 포텐협동조합이 공식 법인으로 출범하였습니다. 사업자등록번호 661-87-04078로 등록된 포텐협동조합은 이제 본격적인 사업 활동을 시작합니다.</div>
+          </div>
+        </div>
+
+        <!-- 활동보고 1 -->
+        <div class="news-card" data-category="report">
+          <div class="news-date">
+            <div class="day">27</div>
+            <div class="month">FEB 2026</div>
+          </div>
+          <div style="flex: 1;">
+            <span class="news-badge" style="background: rgba(29,53,87,0.1); color: var(--primary);">활동보고</span>
+            <div class="news-title">창립총회 개최 및 정관 제정 완료</div>
+            <div class="news-preview">2026년 2월 27일 포텐협동조합 창립총회가 개최되었습니다. 정관 심의·의결, 사업계획 확정, 초대 이사장 및 임원 선출이 이루어졌으며, 대전광역시에 신고 서류 제출을 완료하였습니다.</div>
+          </div>
+        </div>
+
+        <!-- 공지 3 -->
+        <div class="news-card" data-category="notice">
+          <div class="news-date">
+            <div class="day">12</div>
+            <div class="month">FEB 2026</div>
+          </div>
+          <div style="flex: 1;">
+            <span class="news-badge notice">공지</span>
+            <div class="news-title">포텐협동조합 설립 준비위원회 구성</div>
+            <div class="news-preview">2026년 2월 12일 포텐협동조합 설립 준비위원회가 공식 구성되었습니다. 경영지도사 40기를 중심으로 한 준비위원들이 모여 창립총회 준비, 정관 초안 작성, 출자금 계획 수립 등을 시작하였습니다.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 페이지네이션 영역 (향후 활용) -->
+      <div style="text-align: center; margin-top: 40px; padding: 24px; background: var(--light-bg); border-radius: var(--radius); color: var(--text-muted); font-size: 14px;">
+        현재 5건의 소식이 있습니다. 새로운 소식이 있으면 이 페이지에 추가됩니다.
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-text">포텐협동조합</div>
+        <div class="logo-en">Poten Co-op · Together, Further</div>
+        <p>경영·기술·사업화 전문가들이<br>자주적·자립적·자치적으로 협력하는<br>전문가 협동조합</p>
+      </div>
+      <div class="footer-col">
+        <h4>바로가기</h4>
+        <ul>
+          <li><a href="about.html">조합 소개</a></li>
+          <li><a href="business.html">사업 소개</a></li>
+          <li><a href="charter.html">정관</a></li>
+          <li><a href="members.html">조합원 명부</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>소식</h4>
+        <ul>
+          <li><a href="news.html">공지사항</a></li>
+          <li><a href="join.html">조합 가입</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>연락처</h4>
+        <p>📍 대전광역시 동구 태전로 24, 3층</p>
+        <p>📞 042-716-5696</p>
+        <p>📋 사업자등록번호: 661-87-04078</p>
+        <p>🏛️ 이사장: 박동구</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 포텐협동조합. All rights reserved.</span>
+      <span>설립일: 2026년 3월 27일</span>
+    </div>
+  </footer>
+</div>
+
+<script src="../js/main.js"></script>
+<script>
+  function filterNews(category, btn) {
+    // Update buttons
+    document.querySelectorAll('[onclick^="filterNews"]').forEach(b => {
+      b.style.background = 'var(--light-bg)';
+      b.style.color = 'var(--text)';
+      b.style.borderColor = 'var(--border)';
+    });
+    btn.style.background = 'var(--primary)';
+    btn.style.color = '#fff';
+    btn.style.borderColor = 'var(--primary)';
+
+    // Filter cards
+    document.querySelectorAll('.news-card').forEach(card => {
+      if (category === 'all' || card.dataset.category === category) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script>
+</body>
+</html>
